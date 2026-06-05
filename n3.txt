@@ -1,0 +1,9 @@
+You'll get an error similar to:
+
+remote: error: File huge_file.zip is 3.0 GB; this exceeds GitHub's file size limit of 100 MB
+remote: error: GH001: Large files detected.
+Why Git hates huge files
+
+Git stores versions of files. If you keep changing a 3 GB file and committing it, your repository can become enormous very quickly.
+
+Git works best with:
